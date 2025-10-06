@@ -33,6 +33,9 @@ Engagement Rate (%)	(Total Engagements / Total Impressions) × 100
 CTR (Click-Through Rate)	Percentage of viewers who clicked on the ad
 Total Budget	Campaign expenditure by ad type
 # 📊 Dashboard Components
+
+<img width="1270" height="660" alt="Screenshot 2025-10-06 211307" src="https://github.com/user-attachments/assets/d6da2828-7e21-40c0-8ad1-0efcc55800c0" />
+
 🔹 KPI Cards
 
 340K Total Impressions
